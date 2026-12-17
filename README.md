@@ -10,7 +10,7 @@
 > _"I seek inspiration from those who believe the bug in the code is between the chair and the monitor."_
 
 - I like web development with a focus on backend quality
-- My personal [website](https://www.azevgabriel.com.br)
+- My company web-page: [Uai Code](https://www.uai-code.com)
 - [Chess player](https://www.chess.com/member/azevgabriel) striving for 1300 ELO in rapid games
   - Studying openings, counterplay variations, and improving middle & endgame strategy
 - I live in Poços de Caldas, Minas Gerais, Brazil.
